@@ -34,3 +34,6 @@ Try courses
 Good reads
 * http://highscalability.com/blog/2016/1/11/a-beginners-guide-to-scaling-to-11-million-users-on-amazons.html
 * Blogs like these : https://aws.amazon.com/blogs/storage/automating-amazon-ebs-volume-resizing-with-aws-step-functions-and-aws-systems-manager/
+* Definitely go through lots of Youtube vides for other's thought process on architecting , Using AWS is an art and science
+* https://www.youtube.com/watch?v=Zvz-qYYhvMk
+* https://www.youtube.com/watch?v=Du478i9O_mc

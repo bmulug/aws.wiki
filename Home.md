@@ -12,22 +12,22 @@ Pre requisites:
 * Practice sitting for 130 minutes with focus
 
 Be familiar with all AWS topics, Know as many products in the 4 areas AWS mentions 
-* IAM roles/policies,
-* SQS/SNS/Step
+* IAM roles/policies
 * S3 ( all possibilities including Cross region replication) 
-* Autoscaling 
 * VPC - Nat Gateway , Security gateway , Private/Public subnet
 * EC2 - Copy of Ec2 in another region
+* Autoscaling , ECS etc
+* Cluster/Spread placements
 * Usage of Storage gateways different scenarios
 * EBS Best suitable storage in different cases IOPs/Throughput
 * EFS
+* SQS/SNS/Step
 * Global accelerator 
 * Transit Gateway
-* Cluster/Spread placements
+* RDS
 * Availability and Performance - Multi AZ , Read replicas , Elasticache
 * Cost
-* RDS
-* Dynamodb , ALB
+* DYNAMO DB, ALB
 * AWS Shield , AWS WAF
 * RTO/RPO 
 * FSX windows 

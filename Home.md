@@ -34,7 +34,8 @@ Be familiar with all AWS topics, Know as many products in the 4 areas AWS mentio
 
 Must do : 
 * Do both AWS Certified Solutions Architect – Associate (SAA-C02) and SAA-C01 
-* Read all White papers - AWS_Disaster_Recovery.pdf , AWS_Well-Architected_Framework.pdf, 
+* Read all White papers - AWS_Disaster_Recovery.pdf , AWS_Well-Architected_Framework.pdf
+* Some times user guides are great eg: https://docs.aws.amazon.com/storagegateway/latest/userguide/WhatIsStorageGateway.html
 * Go through AWS FAQs is a must
 * Go through AWS Blogs , these are really good ones eg: 
 * Hands on exercises as many topics ( few of them are exception eg: Direct connect , VPN setup)

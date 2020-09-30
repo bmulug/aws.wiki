@@ -1,7 +1,5 @@
 Welcome to the AWS Architect associate wiki, might help your preparation!
 
-https://www.aws.training/Details/eLearning?id=34737
-
 Objective : suggest the best possible, most cost effective , most suitable solutions
 
 * 65 Questions in 130 minutes passing score 72%
@@ -9,24 +7,30 @@ Objective : suggest the best possible, most cost effective , most suitable solut
 
 Pre requisites:
 * Working experience with AWS would definitely help
+* Practice sitting for 130 minutes with focus
 
 Learn lot of topics : 
 * 
 
 Must do : 
 * Do both AWS Certified Solutions Architect – Associate (SAA-C02) and SAA-C01 
-* 15 free questions to test first : https://www.whizlabs.com/aws-solutions-architect-professional/
 * Read all White papers - AWS_Disaster_Recovery.pdf , AWS_Well-Architected_Framework.pdf, 
 * Go through AWS FAQs is a must
 * Go through AWS Blogs , these are really good ones eg: 
 * Hands on exercises as many topics ( few of them are exception eg: Direct connect , VPN setup)
-
+* Try APIs , AWS console is good for visual , knowing APIs is the best
+* Dont try free dumps, most of them answers and explanations will mis guide you
 
 Try courses 
-* Udemy AWS Certified Solutions Architect–Professional : Real Tests  Get Certified
-* Udemy AWS Certified Solutions Architect Professional Practice Exam Jon Bosco
-* Ultimate AWS Certified Solutions Architect Professional 2020 Stephane
+* Free from AWS training : Exam Readiness: AWS Certified Solutions Architect – Associate (Digital)
+* Free AWS Webinars are good
+* Medium.com Articles are great
+* 
+* Cheatsheets are good, validate with AWS on latest limitations : https://tutorialsdojo.com
+* Udemy Ryan's https://www.udemy.com/share/101WaCAEUbd15URHo=/
+* Udemy Chandra's https://www.udemy.com/share/101YXIAEUbd15URHo=/
+* Udemy practice tests from Jon https://www.udemy.com/share/102DhnAEUbd15URHo=/
 
 Good reads
 * http://highscalability.com/blog/2016/1/11/a-beginners-guide-to-scaling-to-11-million-users-on-amazons.html
-* 
+* Blogs like these : https://aws.amazon.com/blogs/storage/automating-amazon-ebs-volume-resizing-with-aws-step-functions-and-aws-systems-manager/

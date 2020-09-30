@@ -1,4 +1,4 @@
-Welcome to the AWS Architect associate wiki, might help your preparation!
+Welcome to the AWS Architect associate, might help your preparation!
 
 Objective : suggest the best possible, most cost effective , most suitable solutions
 
@@ -9,8 +9,28 @@ Pre requisites:
 * Working experience with AWS would definitely help
 * Practice sitting for 130 minutes with focus
 
-Learn lot of topics : 
-* 
+Be familiar with all AWS topics, Know as many products in the 4 areas AWS mentions 
+* IAM roles/policies,
+* SQS/SNS/Step
+* S3 ( all possibilities including Cross region replication) 
+* Autoscaling 
+* VPC - Nat Gateway , Security gateway , Private/Public subnet
+* EC2 - Copy of Ec2 in another region
+* Usage of Storage gateways different scenarios
+* EBS Best suitable storage in different cases IOPs/Throughput
+* EFS
+* Global accelerator 
+* Transit Gateway
+* Cluster/Spread placements
+* Availability and Performance - Multi AZ , Read replicas , Elasticache
+* Cost
+* RDS
+* Dynamodb , ALB
+* AWS Shield , AWS WAF
+* RTO/RPO 
+* FSX windows 
+* Global products
+* Much more..
 
 Must do : 
 * Do both AWS Certified Solutions Architect – Associate (SAA-C02) and SAA-C01 
@@ -25,7 +45,6 @@ Try courses
 * Free from AWS training : Exam Readiness: AWS Certified Solutions Architect – Associate (Digital)
 * Free AWS Webinars are good
 * Medium.com Articles are great
-* 
 * Cheatsheets are good, validate with AWS on latest limitations : https://tutorialsdojo.com
 * Udemy Ryan's https://www.udemy.com/share/101WaCAEUbd15URHo=/
 * Udemy Chandra's https://www.udemy.com/share/101YXIAEUbd15URHo=/

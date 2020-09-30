@@ -41,6 +41,22 @@ Must do :
 * Hands on exercises as many topics ( few of them are exception eg: Direct connect , VPN setup)
 * Try APIs , AWS console is good for visual , knowing APIs is the best
 * Dont try free dumps, most of them answers and explanations will mis guide you
+* Go through lots of architectures for ideas eg: https://www.thorntech.com/2016/10/serverless-website-aws-lambda/
+
+Various AWS links:
+* https://aws.amazon.com/architecture/security-identity-compliance/?cards-all.sort-by=item.additionalFields.sortDate&cards-all.sort-order=desc
+* https://aws.amazon.com/premiumsupport/knowledge-center/secure-s3-resources/
+* https://d1.awsstatic.com/whitepapers/aws-building-fault-tolerant-applications.pdf
+* https://d1.awsstatic.com/whitepapers/AWS%20Storage%20Services%20Whitepaper-v9.pdf
+* https://d1.awsstatic.com/whitepapers/aws-overview.pdfhttps://aws.amazon.com/storagegateway/features/https://tutorialsdojo.com/aws-lambda/
+* https://docs.aws.amazon.com/storagegateway/latest/userguide/WhatIsStorageGateway.html
+* https://aws.amazon.com/premiumsupport/knowledge-center/access-efs-across-accounts/
+* https://aws.amazon.com/architecture/security-identity-compliance/?cards-all.sort-by=item.additionalFields.sortDate&cards-all.sort-order=desc
+* https://aws.amazon.com/blogs/database/selecting-the-right-encryption-options-for-amazon-rds-and-amazon-aurora-database-engines/
+* Blue/Green within ALB: https://aws.amazon.com/blogs/aws/new-application-load-balancer-simplifies-deployment-with-weighted-target-groups/Zerotrust: https://aws.amazon.com/blogs/publicsector/how-to-think-about-zero-trust-architectures-on-aws/
+* https://aws.amazon.com/ec2/instance-types/https://aws.amazon.com/blogs/storage/aws-storage-gateway-in-2019/
+* https://www.aws.training/Details/Curriculum?id=20685
+
 
 Try courses 
 * Free from AWS training : Exam Readiness: AWS Certified Solutions Architect – Associate (Digital)
@@ -49,7 +65,7 @@ Try courses
 * Cheatsheets are good, validate with AWS on latest limitations : https://tutorialsdojo.com
 * Udemy Ryan's https://www.udemy.com/share/101WaCAEUbd15URHo=/
 * Udemy Chandra's https://www.udemy.com/share/101YXIAEUbd15URHo=/
-* Udemy practice tests from Jon https://www.udemy.com/share/102DhnAEUbd15URHo=/
+* Udemy Jon Bosco practice tests from Jon https://www.udemy.com/share/102DhnAEUbd15URHo=/
 
 Good reads
 * http://highscalability.com/blog/2016/1/11/a-beginners-guide-to-scaling-to-11-million-users-on-amazons.html

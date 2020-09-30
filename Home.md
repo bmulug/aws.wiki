@@ -2,6 +2,8 @@ Welcome to the AWS Architect associate, might help your preparation!
 
 Objective : suggest the best possible, most cost effective , most suitable solutions
 
+* Humble advise is dont just prepare for certification, go with curiosity to learn AWS. AWS has many great things, you can generate lots of architectural patterns with the services they offer
+
 * 65 Questions in 130 minutes passing score 72%
 * Will probably run out of time , definitely flag and comeback to complex questions.
 
